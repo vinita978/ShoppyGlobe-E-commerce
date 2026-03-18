@@ -41,7 +41,7 @@ function App() {
   <Header cartItems={cartItems} />
   <Routes>
     <Route
-      path="/"
+      path="/ShoppyGlobe-E-commerce/"
       element={<ProductList onAddToCart={handleAddToCart} />}
     />
     <Route

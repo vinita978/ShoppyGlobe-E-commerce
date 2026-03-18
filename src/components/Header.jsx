@@ -9,11 +9,11 @@ function Header({ cartItems = [] }) {
     <header className="header">
       <div className="header-container">
         <h1 className="logo">
-          <Link to="/">ShoppyGlobe</Link>
+          <Link to="/ShoppyGlobe-E-commerce/">ShoppyGlobe</Link>
         </h1>
 
         <nav className="nav-links">
-          <Link to="/">Home</Link>
+          <Link to="/ShoppyGlobe-E-commerce/">Home</Link>
           <Link to="/browse">Products List</Link>
           <Link to="/cart" className="cart-link">
             <ShoppingCart size={18} />
